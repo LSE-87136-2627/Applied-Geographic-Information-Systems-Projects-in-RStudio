@@ -1,2 +1,7 @@
-# Pollution-and-Crime-Applied Geographic Information Systems-
-Replicating some academic work
+# Geographic Information Systems Projects 
+
+Some academic work:
+
+Pollution-and-Crime-Applied-GIS
+
+
